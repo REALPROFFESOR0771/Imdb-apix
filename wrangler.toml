@@ -1,4 +1,4 @@
-name = "IMDB-API"
+name = "imdb-api"
 main = "src/index.js"
 compatibility_date = "2025-04-13"
 
